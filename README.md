@@ -65,6 +65,8 @@ PYTHONPATH=src python -m unittest discover -s tests -v            # or: make tes
 docker compose up --build
 ```
 
+Docker build and run verified Dec 29, 2026: image `williekay/docker-image-scanner:local` built from this Dockerfile and the container health endpoint returned 200.
+
 Config: env vars (`SCANNER_*`, see `.env.example`) or a policy JSON file
 (see `policy.example.json`): `min_score`, `fail_on` severity,
 `disabled_rules`, and the layer/size thresholds. Unknown rule codes in a
