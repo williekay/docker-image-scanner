@@ -1,0 +1,12 @@
+services:
+  docker-image-scanner:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      SCANNER_LOG_LEVEL: INFO
+      SCANNER_MIN_SCORE: "0"
+    volumes:
+      - scanner-data:/data
+volumes:
+  scanner-data:

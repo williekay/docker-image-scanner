@@ -1,0 +1,8 @@
+{
+  "min_score": 80,
+  "fail_on": "high",
+  "large_layer_bytes": 104857600,
+  "max_layers": 25,
+  "max_total_bytes": 1073741824,
+  "disabled_rules": []
+}

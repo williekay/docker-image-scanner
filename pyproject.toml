@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "docker-image-scanner"
-version = "0.1.0"
+version = "0.2.0"
 description = "Static Dockerfile and image layer manifest scanner, no Docker daemon needed"
 readme = "README.md"
 requires-python = ">=3.11"
