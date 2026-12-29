@@ -1,0 +1,4 @@
+FROM python:latest
+ENV API_KEY=demo-not-a-real-key-12345
+COPY . /app
+CMD ["python", "/app/main.py"]

@@ -1,0 +1,15 @@
+{
+  "image": "demo-app:latest",
+  "layers": [
+    {
+      "digest": "sha256:aaa111",
+      "size_bytes": 47185920,
+      "created_by": "base"
+    },
+    {
+      "digest": "sha256:bbb222",
+      "size_bytes": 188743680,
+      "created_by": "RUN pip install"
+    }
+  ]
+}

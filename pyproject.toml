@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docker-image-scanner"
+version = "0.1.0"
+description = "Static Dockerfile and image layer manifest scanner, no Docker daemon needed"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "William Kwaw Nrenzah" }]
+dependencies = []
+
+[project.scripts]
+docker-image-scanner = "docker_image_scanner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
